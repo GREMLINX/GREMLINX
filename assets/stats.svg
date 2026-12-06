@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="330" viewBox="0 0 840 330" role="img" aria-labelledby="t d">
+<title id="t">GREMLINX's log</title>
+<desc id="d">1,129 contributions, 12 days active, 40 pull requests merged, 124 issues opened, 11 days current streak. StayArrwhile's code: Go 57%, TypeScript 26%, HTML 8%, JavaScript 5%, Other 2%. Docked: v0.4.4, 4 Dec 2026. Next to sail: v0.4.5, The music inbox: drop unsorted music in, and it comes out sorted.</desc>
+<rect x="0.5" y="0.5" width="839" height="329" rx="10" fill="#111815" stroke="#2a332f"/>
+<text x="28" y="38" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" letter-spacing="1.6" fill="#e8b04b">THE LOG</text>
+<text x="812" y="38" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" fill="#9aa39f" text-anchor="end">GitHub activity in the last year</text>
+<text x="28" y="86" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="600" fill="#ece7da">1,129</text>
+<text x="28" y="108" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" fill="#9aa39f">contributions</text>
+<text x="184.8" y="86" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="600" fill="#ece7da">12</text>
+<text x="184.8" y="108" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" fill="#9aa39f">days active</text>
+<text x="341.6" y="86" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="600" fill="#ece7da">40</text>
+<text x="341.6" y="108" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" fill="#9aa39f">pull requests merged</text>
+<text x="498.40000000000003" y="86" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="600" fill="#ece7da">124</text>
+<text x="498.40000000000003" y="108" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" fill="#9aa39f">issues opened</text>
+<text x="655.2" y="86" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="600" fill="#e8b04b">11 days</text>
+<text x="655.2" y="108" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" fill="#9aa39f">current streak</text>
+<text x="28" y="150" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" fill="#ece7da"><tspan font-weight="600">StayArrwhile</tspan><tspan fill="#9aa39f"> is written in</tspan></text>
+<clipPath id="bar"><rect x="28" y="162" width="784" height="8" rx="4"/></clipPath>
+<g clip-path="url(#bar)"><rect x="28.0" y="162" width="450.3" height="8" fill="#6fd6c8"/><rect x="477.8" y="162" width="207.2" height="8" fill="#e8b04b"/><rect x="684.5" y="162" width="67.0" height="8" fill="#ece7da"/><rect x="751.0" y="162" width="38.5" height="8" fill="#9aa39f"/><rect x="789.0" y="162" width="19.9" height="8" fill="#3f4945"/></g>
+<circle cx="32" cy="190" r="4" fill="#6fd6c8"/><text x="42" y="194" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" fill="#ece7da">Go 57.4%</text>
+<circle cx="188.8" cy="190" r="4" fill="#e8b04b"/><text x="198.8" y="194" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" fill="#ece7da">TypeScript 26.4%</text>
+<circle cx="345.6" cy="190" r="4" fill="#ece7da"/><text x="355.6" y="194" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" fill="#ece7da">HTML 8.5%</text>
+<circle cx="502.40000000000003" cy="190" r="4" fill="#9aa39f"/><text x="512.4000000000001" y="194" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" fill="#ece7da">JavaScript 4.9%</text>
+<circle cx="659.2" cy="190" r="4" fill="#3f4945"/><text x="669.2" y="194" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" fill="#ece7da">Other 2.5%</text>
+<line x1="28" x2="812" y1="222" y2="222" stroke="#2a332f"/>
+<text x="28" y="248" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#9aa39f">STAYARRWHILE NOW</text>
+<circle cx="33" cy="272" r="4.5" fill="#6fd6c8"/><text x="46" y="276" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" fill="#6fd6c8">Docked</text>
+<text x="148" y="276" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="12.5" font-weight="600" fill="#ece7da">v0.4.4</text>
+<text x="214" y="276" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" fill="#9aa39f">4 Dec 2026</text>
+<circle cx="33" cy="300" r="4" fill="none" stroke="#e8b04b" stroke-width="1.5"/><text x="46" y="304" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" fill="#e8b04b">Next to sail</text>
+<text x="148" y="304" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="12.5" font-weight="600" fill="#ece7da">v0.4.5</text>
+<text x="214" y="304" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" fill="#9aa39f">The music inbox: drop unsorted music in, and it comes out sorted</text>
+</svg>

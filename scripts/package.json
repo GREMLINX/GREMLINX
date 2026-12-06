@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "description": "Builds the profile's name banner: node banner.cjs. The stats card (card.mjs) needs nothing installed.",
+  "dependencies": {
+    "fontkit": "^3.0.0"
+  }
+}
