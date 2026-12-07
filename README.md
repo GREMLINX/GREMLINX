@@ -26,7 +26,7 @@ I build self-hosted software that looks after itself, so the people using it can
 **Security you can check:** signed releases, a bill of materials, no telemetry.<br>
 **Steady releases:** at most one a week in Alpha, each reviewed and tested.
 
-[Install](https://github.com/StayArrwhile/StayArrwhile#install) · [Roadmap](https://github.com/StayArrwhile/StayArrwhile/blob/main/ROADMAP.md) · [Contributing](https://github.com/StayArrwhile/StayArrwhile/blob/main/CONTRIBUTING.md) · [Security](https://github.com/StayArrwhile/StayArrwhile/blob/main/SECURITY.md)
+[Install](https://github.com/StayArrwhile/StayArrwhile#install) · [Roadmap](https://github.com/StayArrwhile/StayArrwhile/blob/main/ROADMAP.md) · [Contributing](https://github.com/StayArrwhile/StayArrwhile/blob/main/CONTRIBUTING.md) · [Security](https://github.com/StayArrwhile/StayArrwhile/blob/main/.github/SECURITY.md)
 
 <br>
 
