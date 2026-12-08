@@ -13,7 +13,8 @@ I build self-hosted software that looks after itself, so the people using it can
   </picture>
 </a>
 
-<a href="https://github.com/StayArrwhile/StayArrwhile/releases"><img alt="The latest release" src="https://img.shields.io/github/v/release/StayArrwhile/StayArrwhile?include_prereleases&label=release&color=e8b04b&labelColor=111815"></a>
+<a href="https://hub.docker.com/r/stayarrwhile/stayarrwhile"><img alt="Docker image: the newest version on Docker Hub" src="https://img.shields.io/docker/v/stayarrwhile/stayarrwhile?sort=semver&logo=docker&logoColor=white&label=version&color=6fd6c8&labelColor=111815"></a>
+<a href="https://hub.docker.com/r/stayarrwhile/stayarrwhile"><img alt="Docker Hub pulls: every download of the image, by people and machines alike" src="https://img.shields.io/docker/pulls/stayarrwhile/stayarrwhile?logo=docker&logoColor=white&label=pulls&color=6fd6c8&labelColor=111815"></a>
 <a href="https://github.com/StayArrwhile/StayArrwhile/blob/main/LICENSE"><img alt="Licence: GPL-3.0" src="https://img.shields.io/badge/licence-GPL--3.0-6fd6c8?style=flat&labelColor=111815"></a>
 <a href="https://github.com/StayArrwhile/StayArrwhile/blob/main/PRIVACY.md"><img alt="Telemetry: none" src="https://img.shields.io/badge/telemetry-none-6fd6c8?style=flat&labelColor=111815"></a>
 <a href="https://scorecard.dev/viewer/?uri=github.com/StayArrwhile/StayArrwhile"><img alt="OpenSSF Scorecard" src="https://api.scorecard.dev/projects/github.com/StayArrwhile/StayArrwhile/badge"></a>
@@ -24,9 +25,9 @@ I build self-hosted software that looks after itself, so the people using it can
 **An autopilot** for stalled downloads and VPN drops, each job Off, Ask me or Automatic.<br>
 **559 indexer sites built in,** with health checks and FlareSolverr: no Prowlarr to run.<br>
 **Security you can check:** signed releases, a bill of materials, no telemetry.<br>
-**Steady releases:** at most one a week in Alpha, each reviewed and tested.
+**Steady releases:** each one reviewed, tested and signed before it ships.
 
-[Install](https://github.com/StayArrwhile/StayArrwhile#install) · [Roadmap](https://github.com/StayArrwhile/StayArrwhile/blob/main/ROADMAP.md) · [Contributing](https://github.com/StayArrwhile/StayArrwhile/blob/main/CONTRIBUTING.md) · [Security](https://github.com/StayArrwhile/StayArrwhile/blob/main/.github/SECURITY.md)
+[Quick start](https://github.com/StayArrwhile/StayArrwhile#quick-start) · [Install](https://github.com/StayArrwhile/StayArrwhile#install) · [Roadmap](https://github.com/StayArrwhile/StayArrwhile/blob/main/ROADMAP.md) · [Contributing](https://github.com/StayArrwhile/StayArrwhile/blob/main/CONTRIBUTING.md) · [Security](https://github.com/StayArrwhile/StayArrwhile/blob/main/.github/SECURITY.md)
 
 <br>
 
